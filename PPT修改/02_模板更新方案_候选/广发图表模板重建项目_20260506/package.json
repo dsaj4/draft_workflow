@@ -1,0 +1,14 @@
+{
+  "name": "gf-chart-template-rebuild",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable GF Securities-style PPT chart generator rebuilt from the reference deck.",
+  "main": "src/build-test-deck.js",
+  "scripts": {
+    "build": "node src/build-test-deck.js",
+    "render": "powershell -ExecutionPolicy Bypass -File scripts/render-with-powerpoint.ps1"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

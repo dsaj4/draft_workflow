@@ -1,0 +1,18 @@
+# Dependency directories
+node_modules/
+
+# Generated caches and temporary work areas
+_work/
+**/_work/
+过程缓存/
+**/过程缓存/
+
+# Archive packages are large duplicated snapshots; keep archive manifests instead.
+*.zip
+
+# Office temporary lock files
+~$*
+
+# OS metadata
+.DS_Store
+Thumbs.db
